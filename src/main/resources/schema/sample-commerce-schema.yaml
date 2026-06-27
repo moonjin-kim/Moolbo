@@ -1,0 +1,46 @@
+source: sample-commerce
+tables:
+  - name: orders
+    description: 주문 헤더
+    columns:
+      - name: order_id
+        description: 주문 식별자
+      - name: customer_id
+        description: 주문 고객 식별자
+      - name: status
+        description: 주문 상태
+      - name: gross_amount
+        description: 총 주문 금액
+      - name: net_amount
+        description: 할인 반영 후 주문 금액
+      - name: ordered_at
+        description: 주문 일시
+  - name: order_items
+    description: 주문 상품 라인
+    columns:
+      - name: order_id
+        description: 주문 식별자
+      - name: product_id
+        description: 상품 식별자
+      - name: quantity
+        description: 주문 수량
+      - name: unit_price
+        description: 상품 단가
+  - name: customers
+    description: 고객
+    columns:
+      - name: customer_id
+        description: 고객 식별자
+      - name: customer_name
+        description: 고객 이름
+      - name: customer_email
+        description: 고객 이메일
+      - name: created_at
+        description: 가입 일시
+  - name: products
+    description: 상품
+    columns:
+      - name: product_id
+        description: 상품 식별자
+      - name: category
+        description: 상품 카테고리

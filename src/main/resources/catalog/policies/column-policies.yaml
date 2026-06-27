@@ -1,0 +1,23 @@
+allowed_dimension:
+  - order_id
+  - customer_id
+  - product_id
+  - status
+  - category
+  - ordered_at
+  - created_at
+allowed_metric:
+  - order_count
+  - gross_amount
+  - net_amount
+  - quantity
+aggregate_only:
+  - unit_price
+masked:
+  - customer_name
+  - customer_email
+blocked:
+  - private_note
+  - credential_digest
+  - raw_contact
+  - address
